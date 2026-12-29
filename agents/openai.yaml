@@ -1,0 +1,4 @@
+interface:
+  display_name: "三餐与补剂综合评估"
+  short_description: "根据三餐和营养品标签，先查重复摄入与搭配冲突，再给调整和复盘建议"
+  default_prompt: "用 $nutrition-evidence 引导我描述三餐和补剂，先查重复成分、用药冲突和服用时间，再结合目标判断是否需要调整。"
